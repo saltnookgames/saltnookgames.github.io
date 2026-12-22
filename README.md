@@ -1,1 +1,3 @@
-# saltnookgames.github.io
+# saltnookgames.com
+
+Salt Nook Games sitesi.
